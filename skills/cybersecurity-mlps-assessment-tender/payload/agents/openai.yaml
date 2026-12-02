@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "网络安全等级保护测评招投标商机"
+display_name_en: "Cybersecurity MLPS Assessment Tenders"
+short_description: "网络安全等级保护测评商机查询与原文核验"
+description: "查询网络安全等级保护测评招投标线索，核验测评对象、服务范围及采购要求，区分单独整改、设备采购和其他安全服务。"
+default_prompt: "使用 $cybersecurity-mlps-assessment-tender 查询网络安全等级保护测评招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天网络安全等级保护测评招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的网络安全等级保护测评公告，整理项目范围、交付期限和资格要求。"
+- "分析网络安全等级保护测评招中标情况，说明样本覆盖、项目范围与金额口径。"
+examples_en:
+- "Find recent cybersecurity classified protection assessment tenders, starting with page one and noting unverified details."
+- "Review my cybersecurity classified protection assessment notice for project scope, delivery period and eligibility requirements."
+- "Analyze cybersecurity classified protection assessment tenders and awards, explaining sample coverage, project scope and amount definitions."
+interface:
+  display_name: "网络安全等级保护测评招投标商机"
+  short_description: "网络安全等级保护测评商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $cybersecurity-mlps-assessment-tender 查询网络安全等级保护测评招投标商机，说明证据和待核验事项。"
